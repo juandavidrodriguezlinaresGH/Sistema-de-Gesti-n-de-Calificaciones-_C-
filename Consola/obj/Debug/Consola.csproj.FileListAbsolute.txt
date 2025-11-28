@@ -1,0 +1,7 @@
+C:\Users\JOHANNA\Desktop\proyectos C#\Consola\Consola\bin\Debug\Consola.exe.config
+C:\Users\JOHANNA\Desktop\proyectos C#\Consola\Consola\bin\Debug\Consola.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\Consola\Consola\bin\Debug\Consola.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\Consola\Consola\obj\Debug\Consola.csproj.AssemblyReference.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\Consola\Consola\obj\Debug\Consola.csproj.CoreCompileInputs.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\Consola\Consola\obj\Debug\Consola.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\Consola\Consola\obj\Debug\Consola.pdb
